@@ -1,0 +1,24 @@
+# CLion / JetBrains
+.idea/
+
+# CMake build folders
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+Makefile
+
+# Binaries
+*.o
+*.out
+*.exe
+*.a
+*.so
+*.dylib
+playground
+untitled
+
+# macOS
+.DS_Store
+
